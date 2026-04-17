@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-zh="多功能搜索引擎" data-en="MultiSearch">多功能搜索引擎</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- 语言切换 -->
+  <div class="lang-switch">
+    <button class="lang-btn active" onclick="changeLang('zh')">中文</button>
+    <button class="lang-btn" onclick="changeLang('en')">English</button>
+  </div>
+
+  <h3 
+    data-zh="多功能搜索引擎" 
+    data-en="Multifunctional Search Engine">
+    多功能搜索引擎
+  </h3>
+
+  <fieldset>
+    <legend 
+      data-zh="搜索引擎" 
+      data-en="Search engine">
+      搜索引擎
+    </legend>
+    <div class="search-container">
+      <input 
+        class="search-box" 
+        data-zh="输入搜索内容" 
+        data-en="Enter search content"
+        placeholder="输入搜索内容 [Enter search content]">
+
+      <button class="search-engine-button" onclick="searchEngine('bing')"
+        data-zh="使用 www.bing.com 进行搜索"
+        data-en="Search using www.bing.com">
+        使用 www.bing.com 进行搜索
+      </button>
+
+      <button class="search-engine-button" onclick="searchEngine('baidu')"
+        data-zh="使用 www.baidu.com 进行搜索"
+        data-en="Search using www.baidu.com">
+        使用 www.baidu.com 进行搜索
+      </button>
+
+      <button class="search-engine-button" onclick="searchEngine('google')"
+        data-zh="使用 www.google.com 进行搜索"
+        data-en="Search using www.google.com">
+        使用 www.google.com 进行搜索
+      </button>
+
+      <button class="search-engine-button" onclick="searchEngine('sogou')"
+        data-zh="使用 www.sogou.com 进行搜索"
+        data-en="Search using www.sogou.com">
+        使用 www.sogou.com 进行搜索
+      </button>
+
+      <button class="search-engine-button" onclick="searchEngine('sm')"
+        data-zh="使用 www.sm.cn 进行搜索"
+        data-en="Search using www.sm.cn">
+        使用 www.sm.cn 进行搜索
+      </button>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend 
+      data-zh="关于本页" 
+      data-en="About This Page">
+      关于本页
+    </legend>
+    <p>
+      <span data-zh="网页作者：system_mini" data-en="Webpage Author: system_mini">
+        网页作者：system_mini
+      </span>
+    </p>
+  </fieldset>
+
+  <script src="script.js"></script>
+</body>
+</html>
